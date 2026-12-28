@@ -215,7 +215,8 @@ eingereicht werden.
 
 ## Lizenz
 
-Die Nutzungs- und Lizenzbedingungen befinden sich derzeit
-in Ausarbeitung.
+Du darfst PitchGuardian privat oder im Verein nachbauen, anpassen und kostenlos weitergeben. Sammelbestellungen und die Erstattung tatsächlicher Kosten sind erlaubt. Eine Druckerei darf deinen Auftrag gegen Bezahlung ausführen.
 
-Copyright © 2026 Andreas Bernau
+Bitte erhalte die Urheberangaben und kennzeichne eigene Änderungen bei der Weitergabe. Für eine gewerbliche Verwertung über die erlaubte Auftragsfertigung hinaus ist vorab eine gesonderte Vereinbarung erforderlich.
+
+[IDOREA DIY License v1.0](./LICENSE.md#deutsch) · [Kontakt](https://idorea.de/kontakt/)
