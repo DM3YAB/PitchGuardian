@@ -1,5 +1,7 @@
 # PitchGuardian
 
+🇩🇪 [Deutsch](README_DE.md) | 🇬🇧 **English**
+
 ### A foldable DIY campsite occupancy sign for motorhomes and caravans
 
 **A project by campers for campers.**
