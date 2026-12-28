@@ -4,11 +4,11 @@
 
 **A project by campers for campers.**
 
-![PitchGuardian 650](images/PitchGuardian-650.png)
+![PitchGuardian 650](image/PitchGuardian%20650.png)
 
 *PitchGuardian 650 – Concept visualization*
 
-🌐 [Project Website – IDOREA](https://idorea.de/projekte/diy/pitchguardian-650/)
+🌐 [PitchGuardian 650 – IDOREA](https://idorea.de/projekte/diy/pitchguardian-650/)
 
 ---
 
