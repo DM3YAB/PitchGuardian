@@ -87,15 +87,6 @@ Sometimes a simple idea leads to something
 we never thought of before.
 
 ---
-## License
-
-You may build, adapt and share PitchGuardian free of charge for personal and non-commercial club use. Group orders and reimbursement of actual costs are permitted. You may pay a print shop to fulfil your order.
-
-Retain existing credits and identify your changes when sharing. Commercial use beyond the permitted contract work requires a separate prior agreement.
-
-[IDOREA DIY License v1.0](./LICENSE.md#english) · [Contact](https://idorea.de/kontakt/)
-
----
 
 ## Author
 
@@ -106,9 +97,10 @@ Retain existing credits and identify your changes when sharing. Commercial use b
 [Project Website](https://idorea.de/projekte/diy/pitchguardian-650/)
 
 ---
-
 ## License
 
-Licensing terms are currently under consideration.
+You may build, adapt and share PitchGuardian free of charge for personal and non-commercial club use. Group orders and reimbursement of actual costs are permitted. You may pay a print shop to fulfil your order.
 
-Copyright © 2026 Andreas Bernau
+Retain existing credits and identify your changes when sharing. Commercial use beyond the permitted contract work requires a separate prior agreement.
+
+[IDOREA DIY License v1.0](./LICENSE.md#english) · [Contact](https://idorea.de/kontakt/)
